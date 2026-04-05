@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lx1sx</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* animated gradient glow */
+    .bg-glow {
+      position: fixed;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(120,120,255,0.2), transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      filter: blur(120px);
+      animation: moveGlow 10s infinite alternate ease-in-out;
+      z-index: -1;
+    }
+
+    @keyframes moveGlow {
+      0% { transform: translate(-50%, -50%) scale(1); }
+      100% { transform: translate(-40%, -60%) scale(1.2); }
+    }
+
+    .section {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      letter-spacing: 8px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      animation: fadeUp 1.2s ease forwards;
+    }
+
+    .hero p {
+      font-size: 15px;
+      opacity: 0.6;
+      animation: fadeUp 1.5s ease forwards;
+    }
+
+    .scroll {
+      position: absolute;
+      bottom: 40px;
+      font-size: 12px;
+      opacity: 0.4;
+      animation: float 2s infinite;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(8px); }
+    }
+
+    .content {
+      max-width: 520px;
+    }
+
+    .content h2 {
+      font-size: 24px;
+      margin-bottom: 15px;
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .content p {
+      font-size: 14px;
+      opacity: 0.7;
+      line-height: 1.7;
+      animation: fadeUp 1.3s ease forwards;
+    }
+
+    .quote {
+      font-size: 18px;
+      font-weight: 300;
+      opacity: 0.6;
+      font-style: italic;
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 30px;
+      font-size: 12px;
+      opacity: 0.3;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* subtle divider */
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: rgba(255,255,255,0.2);
+      margin: 20px auto;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="bg-glow"></div>
+
+  <!-- HERO -->
+  <section class="section hero">
+    <div>
+      <h1>lx1sx</h1>
+      <p>Build. Break. Repeat.</p>
+      <div class="scroll">scroll ↓</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <div class="content">
+      <h2>About</h2>
+      <div class="divider"></div>
+      <p>
+        lx1sx is a digital space focused on building simple, powerful,
+        and sometimes experimental things.
+        <br><br>
+        No noise. No distraction. Just creation.
+      </p>
+    </div>
+  </section>
+
+  <!-- QUOTE / SIGNATURE -->
+  <section class="section">
+    <div class="content">
+      <div class="quote">
+        "Not everything needs to be understood."
+      </div>
+      <div class="footer">stay low.</div>
+    </div>
+  </section>
+
+</body>
+</html>
